@@ -1,0 +1,7 @@
+Use case: logo-brand
+Asset type: macOS application icon, square 1024x1024
+Primary request: Create an original, minimal icon for a desktop app that controls a compact walking pad and motivates daily walking progress. Combine a simplified walking-pad belt silhouette with one continuous upward progress line suggesting both a walking stride and a seven-day distance chart.
+Style/medium: crisp vector-like logo mark, flat colors, minimal geometry, polished native macOS app-icon feel, strong silhouette readable at 16px.
+Composition/framing: one centered symbol inside a rounded-square app-icon background, generous safe margin, balanced negative space, front-facing or very slight isometric view only.
+Color palette: deep charcoal/navy background with bright cobalt blue and fresh mint/teal accents; high contrast in light and dark desktop themes.
+Constraints: no text, no letters, no numbers, no manufacturer branding, no existing trademarks, no watermark, no mockup, no 3D extrusion, no photorealism, no decorative clutter, no tiny details. Keep all important artwork well inside the rounded-square safe area.
