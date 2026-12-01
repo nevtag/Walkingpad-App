@@ -8,6 +8,8 @@ The application supports **English, German, French, Spanish, Portuguese,
 Russian and Simplified Chinese (Mandarin)**. Project documentation is maintained
 in English.
 
+![WalkingPad dashboard in German showing the seven-day distance chart, workout metrics, and treadmill controls](docs/images/walkingpad-dashboard.png)
+
 ## Language and region
 
 In **Options → Language**, choose **System language** (the default) or select
